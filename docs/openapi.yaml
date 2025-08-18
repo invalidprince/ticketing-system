@@ -1,0 +1,9 @@
+openapi: 3.1.0
+info:
+  title: Ticketing Minimal API
+  version: 0.0.1
+paths:
+  /healthz:
+    get:
+      responses:
+        '200': {description: OK}
